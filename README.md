@@ -3,6 +3,8 @@
 </div>
 
 # Run and deploy your AI Studio app
+[![ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-https-github.com-tds-portalnovo/)
+
 
 This contains everything you need to run your app locally.
 
@@ -15,6 +17,6 @@ View your app in AI Studio: https://ai.studio/apps/drive/15salb_ORCYobMyO0WsIfDs
 
 1. Install dependencies:
    `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+2. Set the `GEMINI_API_KEY` in [https://linnoff88-dev.github.io/arckhe-https-github.com-tds-portalnovo/](https://linnoff88-dev.github.io/arckhe-https-github.com-tds-portalnovo/) to your Gemini API key
 3. Run the app:
    `npm run dev`
