@@ -12,7 +12,7 @@ export const Footer: React.FC = () => {
                 <PlayCircle className="h-5 w-5 text-white fill-white/20" />
               </div>
               <span className="ml-3 text-xl font-bold tracking-tighter text-white">
-                INEMA<span className="text-brand-500">.PRO</span>
+                ARCKHÉ AI<span className="text-brand-500">.PRO</span>
               </span>
             </div>
             <p className="text-slate-500 text-sm leading-relaxed">
@@ -56,7 +56,7 @@ export const Footer: React.FC = () => {
         
         <div className="border-t border-white/5 pt-10 flex flex-col md:flex-row justify-between items-center gap-6">
           <p className="text-xs text-slate-600 text-center md:text-left">
-            © 2024 INEMA.PRO Systems. All rights reserved.
+            © 2024 ARCKHÉ AI.PRO Systems. All rights reserved.
           </p>
           <div className="flex items-center gap-2 text-xs text-slate-600 font-medium">
             <span>DESIGNED FOR THE FUTURE</span>

@@ -28,7 +28,7 @@ export const Hero: React.FC<HeroProps> = ({ onStartLearning, onTryAI }) => {
         </h1>
         
         <p className="mx-auto max-w-2xl text-lg md:text-xl text-slate-400 mb-12 leading-relaxed">
-          O <strong>INEMA.PRO</strong> é o seu hub de qualificação profissional. Domine ferramentas essenciais como <strong>Power BI, Windows Server e ITIL</strong> com metodologia focada no mercado.
+          O <strong>ARCKHÉ AI.PRO</strong> é o seu hub de qualificação profissional. Domine ferramentas essenciais como <strong>Power BI, Windows Server e ITIL</strong> com metodologia focada no mercado.
         </p>
         
         <div className="flex flex-col sm:flex-row items-center justify-center gap-6">

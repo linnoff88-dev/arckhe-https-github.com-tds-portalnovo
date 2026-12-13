@@ -92,7 +92,7 @@ export const CourseDetail: React.FC<CourseDetailProps> = ({ course, onBack }) =>
                         </button>
                         <div className="flex items-center justify-center gap-2 text-xs text-slate-500 font-medium">
                             <Award className="h-4 w-4" />
-                            <span>Certificado INEMA.PRO incluso</span>
+                            <span>Certificado ARCKHÉ AI.PRO incluso</span>
                         </div>
                     </div>
                 </div>

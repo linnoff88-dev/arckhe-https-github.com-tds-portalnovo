@@ -42,7 +42,7 @@ export const AIAdvisor: React.FC<AIAdvisorProps> = ({ onBack }) => {
             <Sparkles className="h-10 w-10 text-white" />
           </div>
           <h1 className="text-4xl font-bold text-white sm:text-5xl mb-6 tracking-tight">
-            Mentor <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-400 to-cyan-400">INEMA</span>
+            Mentor <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-400 to-cyan-400">ARCKHÉ AI</span>
           </h1>
           <p className="text-lg text-slate-400 max-w-2xl mx-auto leading-relaxed">
             Inteligência Artificial calibrada para arquitetar sua carreira. Descreva sua ambição e receba um protocolo de estudos.
@@ -98,7 +98,7 @@ export const AIAdvisor: React.FC<AIAdvisorProps> = ({ onBack }) => {
         )}
         
         <p className="mt-8 text-center text-xs text-slate-600 font-mono uppercase tracking-widest">
-          Powered by Gemini AI v2.5 • Inema.Pro Systems
+          Powered by Gemini AI v2.5 • ARCKHÉ AI.Pro Systems
         </p>
       </div>
     </div>

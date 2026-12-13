@@ -22,7 +22,7 @@ export const Header: React.FC<HeaderProps> = ({ onLogoClick, onAIClick, currentV
               <PlayCircle className="relative h-6 w-6 text-white fill-white/20" />
             </div>
             <span className="ml-3 text-2xl font-extrabold tracking-tighter text-white">
-              INEMA<span className="text-brand-500">.PRO</span>
+              ARCKHÉ AI<span className="text-brand-500">.PRO</span>
             </span>
           </div>
 

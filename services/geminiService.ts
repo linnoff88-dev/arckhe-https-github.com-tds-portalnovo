@@ -13,8 +13,8 @@ export const getLearningPathSuggestion = async (userGoal: string): Promise<strin
   try {
     const model = 'gemini-2.5-flash';
     const prompt = `
-      Você é um Consultor Sênior de Carreira em TI e Negócios chamado "Mentor INEMA".
-      Você representa a plataforma INEMA.PRO, um centro de treinamento de elite focado em tecnologias corporativas (similar a centros oficiais Microsoft, Cisco, AWS, EXIN).
+      Você é um Consultor Sênior de Carreira em TI e Negócios chamado "Mentor ARCKHÉ AI".
+      Você representa a plataforma ARCKHÉ AI.PRO, um centro de treinamento de elite focado em tecnologias corporativas (similar a centros oficiais Microsoft, Cisco, AWS, EXIN).
       O usuário tem o seguinte objetivo: "${userGoal}".
       
       Crie um roadmap de certificação e estudos (max 300 palavras).
